@@ -1,0 +1,17 @@
+# Spec-Kit Plus Configuration
+version: 1.0.0
+project:
+  name: "Hackathon Todo – Phase II"
+  description: "Full-stack, multi-user web application"
+specification:
+  directory: "specs/"
+  formats:
+    - "markdown"
+  validation:
+    required_sections:
+      - "overview"
+      - "architecture"
+      - "features"
+      - "api"
+      - "database"
+      - "ui"
